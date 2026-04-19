@@ -1,0 +1,7 @@
+{
+  "libs": [
+    { "name": "libil2cpp.so", "expectedHash": "PASTE_HASH_HERE" },
+    { "name": "libunity.so",  "expectedHash": "PASTE_HASH_HERE" },
+    { "name": "libmain.so",   "expectedHash": "PASTE_HASH_HERE" }
+  ]
+}
